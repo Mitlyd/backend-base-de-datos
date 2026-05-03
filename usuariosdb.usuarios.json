@@ -1,0 +1,68 @@
+[{
+  "_id": {
+    "$oid": "69f6c24659bdecf71194da0f"
+  },
+  "nombre": "Shantal Gomez",
+  "email": "shantalG12@gmail.com",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69f6c45e59bdecf71194da10"
+  },
+  "nombre": "Camila Sanchez",
+  "email": "Camilusan21@gmail.com",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69f6c49159bdecf71194da11"
+  },
+  "nombre": "Andres Primera",
+  "email": "andres232@gmail.com",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69f6c52959bdecf71194da13"
+  },
+  "nombre": "Carlos Ramírez",
+  "email": "carlosr99@hotmail.com",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69f6c54559bdecf71194da14"
+  },
+  "nombre": "Laura Martínez",
+  "email": "laura.martinez@gmail.com",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69f6c55659bdecf71194da15"
+  },
+  "nombre": "Valentina Gómez",
+  "email": "valen2gomez@gmail.com",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69f6c57459bdecf71194da16"
+  },
+  "nombre": "Mateo Rodríguez",
+  "email": "mateorodriguez@gmail.com",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69f6c87959bdecf71194da1a"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69f6c8ac59bdecf71194da1b"
+  },
+  "__v": 0
+}]
